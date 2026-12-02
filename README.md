@@ -20,7 +20,7 @@ Marketplace oficial do **direito-imobiliario-adv-os** (IA Combativa).
 ## Instalação
 
 1. Settings → Plugins → Pessoal → **+**
-2. Cole: `https://github.com/sbroggioadv/direito-imobiliario-adv-os-marketplace`
+2. Cole: `https://github.com/Ia-Combativa-Market-Place/direito-imobiliario-adv-os-marketplace`
 3. Instale `direito-imobiliario-adv-os`
 4. `/start-imobiliario` → `/imobiliario-master`
 
